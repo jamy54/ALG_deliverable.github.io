@@ -50,12 +50,6 @@
           "goal": "Linear models, loss functions, gradient descent.",
           "sections": [
             {
-              "id": "mod-2-sec-ue40615p16m",
-              "title": "Lecture Slides",
-              "files": [],
-              "open": false
-            },
-            {
               "id": "mod-2-sec-0xhkaw3nca1f",
               "title": "Lab Notebooks",
               "files": [
@@ -79,14 +73,8 @@
           "goal": "",
           "sections": [
             {
-              "id": "mod-11-sec-1786126824296",
-              "title": "New Section",
-              "files": [],
-              "open": true
-            },
-            {
               "id": "mod-11-sec-1786126839876",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "Hierarchical Clustering",
@@ -104,14 +92,8 @@
           "goal": "",
           "sections": [
             {
-              "id": "mod-12-sec-1786126920078",
-              "title": "New Section",
-              "files": [],
-              "open": true
-            },
-            {
               "id": "mod-12-sec-1786126920979",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "Logistic Regression",
@@ -133,14 +115,8 @@
           "goal": "",
           "sections": [
             {
-              "id": "mod-13-sec-1786127003418",
-              "title": "New Section",
-              "files": [],
-              "open": true
-            },
-            {
               "id": "mod-13-sec-1786127004567",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "Evaluation Metrics: Confusion Matrix, F1, ROC Curve",
@@ -163,7 +139,7 @@
           "sections": [
             {
               "id": "mod-16-sec-1795028564602",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "SVM Hands on",
@@ -182,7 +158,7 @@
           "sections": [
             {
               "id": "mod-5-sec-1795028593582",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "Ensemble Hands on",
@@ -201,7 +177,7 @@
           "sections": [
             {
               "id": "mod-17-sec-1795028795996",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "NN Hands on Mnist",
@@ -227,7 +203,7 @@
           "sections": [
             {
               "id": "mod-19-sec-1795029279304",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "GAN",
@@ -247,46 +223,14 @@
           "id": "mod-3",
           "title": "M10: Optimization",
           "goal": "SGD, Adam, learning rate schedules, regularization.",
-          "sections": [
-            {
-              "id": "mod-3-sec-nz9dxynohe",
-              "title": "Lecture Slides",
-              "files": [],
-              "open": true
-            },
-            {
-              "id": "mod-3-sec-bojqiyfavfu",
-              "title": "Lab Notebooks",
-              "files": [],
-              "open": true
-            }
-          ],
+          "sections": [],
           "open": false
         },
         {
           "id": "mod-4",
           "title": "M11: Privacy-Preserving ML",
           "goal": "Federated learning, differential privacy, secure aggregation.",
-          "sections": [
-            {
-              "id": "mod-4-sec-zcdb271sgt",
-              "title": "Lecture Slides",
-              "files": [],
-              "open": false
-            },
-            {
-              "id": "mod-4-sec-82pmnl997lx",
-              "title": "Papers",
-              "files": [],
-              "open": false
-            },
-            {
-              "id": "mod-4-sec-vzskmw4ugr",
-              "title": "Lab Notebooks",
-              "files": [],
-              "open": false
-            }
-          ],
+          "sections": [],
           "open": false
         }
       ]

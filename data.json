@@ -305,21 +305,18 @@
           "goal": "MLP, backpropagation, activation functions.",
           "sections": [
             {
-              "id": "mod-6-sec-z3wuivg17xc",
-              "title": "Lecture Slides",
-              "files": [],
-              "open": true
-            },
-            {
-              "id": "mod-6-sec-8q1d2dwpehn",
-              "title": "Lab Notebooks",
-              "files": [],
-              "open": true
-            },
-            {
               "id": "mod-6-sec-c3jnri1ietr",
-              "title": "Interactive",
-              "files": [],
+              "title": "Interactive Tutorial",
+              "files": [
+                {
+                  "name": "1",
+                  "url": "https://chatlabcontact.github.io/DL-786/M1/Interactive_tutorial/Introduction_to_AI_ML_Deep_Learning_Interactive_Tutorial_WCAG_Aligned.html"
+                },
+                {
+                  "name": "2",
+                  "url": "https://chatlabcontact.github.io/DL-786/M1/Interactive_tutorial/Preliminaries_Data_Manipulation_Interactive_Tutorial_WCAG_Aligned.html"
+                }
+              ],
               "open": true
             }
           ],
@@ -338,15 +335,14 @@
             },
             {
               "id": "mod-7-sec-h50u8mx420m",
-              "title": "Lab Notebooks",
-              "files": [],
-              "open": false
-            },
-            {
-              "id": "mod-7-sec-qfb4ui6igjo",
-              "title": "Datasets",
-              "files": [],
-              "open": false
+              "title": "Interactive Tutorial",
+              "files": [
+                {
+                  "name": "1",
+                  "url": "https://chatlabcontact.github.io/DL-786/M2/interactive_tutorial/Interactive_Logistic_Regression_Tutorial.html"
+                }
+              ],
+              "open": true
             }
           ],
           "open": false
@@ -364,9 +360,22 @@
             },
             {
               "id": "mod-8-sec-4zu85oslksd",
-              "title": "Lab Notebooks",
-              "files": [],
-              "open": false
+              "title": "Interactive Tutorial",
+              "files": [
+                {
+                  "name": "1",
+                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/Interactive_Feedforward_Neural_Network_Tutorial.html"
+                },
+                {
+                  "name": "2",
+                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/Regularization_Generalization.html"
+                },
+                {
+                  "name": "3",
+                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/Optimization_Algorithms_Interactive_Tutorial_Accessible_V5_Dynamic_Optimizer_Selection.html"
+                }
+              ],
+              "open": true
             }
           ],
           "open": false
@@ -383,16 +392,19 @@
               "open": false
             },
             {
-              "id": "mod-9-sec-p9gy7h3wjal",
-              "title": "Papers",
-              "files": [],
-              "open": false
-            },
-            {
-              "id": "mod-9-sec-s7n7kmj1od",
-              "title": "Lab Notebooks",
-              "files": [],
-              "open": false
+              "id": "mod-9-sec-1797360295686",
+              "title": "Interactive Tutorial",
+              "files": [
+                {
+                  "name": "1",
+                  "url": "https://chatlabcontact.github.io/DL-786/M5/interactive_tutorial/CNN_Basic/cnn_rich_index.html"
+                },
+                {
+                  "name": "2",
+                  "url": "https://chatlabcontact.github.io/DL-786/M5/interactive_tutorial/case_study/cnn_case_index.html"
+                }
+              ],
+              "open": true
             }
           ],
           "open": false
@@ -401,14 +413,42 @@
           "id": "mod-10",
           "title": "M6: Recurrent Neural Network",
           "goal": "",
-          "sections": [],
+          "sections": [
+            {
+              "id": "mod-10-sec-1797360308477",
+              "title": "Interactive Tutorial",
+              "files": [
+                {
+                  "name": "1",
+                  "url": "https://chatlabcontact.github.io/DL-786/M6/interactive_tutorial/rnn_interactive_self_contained_tutorial.html"
+                },
+                {
+                  "name": "2",
+                  "url": "https://chatlabcontact.github.io/DL-786/M6/interactive_tutorial/rnn_part2_modern_recurrent_networks_interactive_tutorial.html"
+                }
+              ],
+              "open": true
+            }
+          ],
           "open": false
         },
         {
           "id": "mod-21",
           "title": "M7: Attention Mechanism and Transformers",
           "goal": "",
-          "sections": [],
+          "sections": [
+            {
+              "id": "mod-21-sec-1797360312169",
+              "title": "Interactive Tutorial",
+              "files": [
+                {
+                  "name": "1",
+                  "url": "https://chatlabcontact.github.io/DL-786/M7/interactive_tutorial/attention_transformer_interactive_tutorial_v3_deep_interactive.html"
+                }
+              ],
+              "open": true
+            }
+          ],
           "open": false
         }
       ]

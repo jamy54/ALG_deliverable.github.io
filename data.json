@@ -76,7 +76,7 @@
         {
           "id": "mod-4",
           "title": "M1: Data Preprocessing",
-          "goal": "Federated learning, differential privacy, secure aggregation.",
+          "goal": "",
           "sections": [
             {
               "id": "mod-4-sec-zcdb271sgt",
@@ -105,14 +105,8 @@
           "goal": "",
           "sections": [
             {
-              "id": "mod-11-sec-1786126824296",
-              "title": "New Section",
-              "files": [],
-              "open": true
-            },
-            {
               "id": "mod-11-sec-1786126839876",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "Hierarchical Clustering",
@@ -130,14 +124,8 @@
           "goal": "",
           "sections": [
             {
-              "id": "mod-12-sec-1786126920078",
-              "title": "New Section",
-              "files": [],
-              "open": true
-            },
-            {
               "id": "mod-12-sec-1786126920979",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "Logistic Regression",
@@ -159,14 +147,8 @@
           "goal": "",
           "sections": [
             {
-              "id": "mod-13-sec-1786127003418",
-              "title": "New Section",
-              "files": [],
-              "open": true
-            },
-            {
               "id": "mod-13-sec-1786127004567",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "Evaluation Metrics: Confusion Matrix, F1, ROC Curve",
@@ -189,19 +171,13 @@
           "sections": [
             {
               "id": "mod-16-sec-1795028564602",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "SVM Hands on",
                   "url": "https://colab.research.google.com/drive/1ScnDkEn9KFJPSVXQdOxzLPArhkJr3580"
                 }
               ],
-              "open": true
-            },
-            {
-              "id": "mod-16-sec-1797357088782",
-              "title": "New Section",
-              "files": [],
               "open": true
             }
           ],
@@ -221,7 +197,7 @@
           "sections": [
             {
               "id": "mod-17-sec-1795028795996",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "NN Hands on Mnist",
@@ -247,7 +223,7 @@
           "sections": [
             {
               "id": "mod-19-sec-1795029279304",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "GAN",
@@ -290,7 +266,7 @@
           "sections": [
             {
               "id": "mod-5-sec-1795028593582",
-              "title": "New Section",
+              "title": "Lab Notebook",
               "files": [
                 {
                   "name": "Ensemble Hands on",
@@ -298,14 +274,15 @@
                 }
               ],
               "open": true
-            },
-            {
-              "id": "mod-5-sec-1797357133458",
-              "title": "New Section",
-              "files": [],
-              "open": true
             }
           ],
+          "open": false
+        },
+        {
+          "id": "mod-22",
+          "title": "M12: Privacy-Preserving ML",
+          "goal": "Federated learning, differential privacy, secure aggregation.",
+          "sections": [],
           "open": false
         }
       ]
@@ -324,33 +301,33 @@
         },
         {
           "id": "mod-6",
-          "title": "M2: Neural Networks",
+          "title": "M1: Introduction",
           "goal": "MLP, backpropagation, activation functions.",
           "sections": [
             {
               "id": "mod-6-sec-z3wuivg17xc",
               "title": "Lecture Slides",
               "files": [],
-              "open": false
+              "open": true
             },
             {
               "id": "mod-6-sec-8q1d2dwpehn",
               "title": "Lab Notebooks",
               "files": [],
-              "open": false
+              "open": true
             },
             {
               "id": "mod-6-sec-c3jnri1ietr",
-              "title": "Datasets",
+              "title": "Interactive",
               "files": [],
-              "open": false
+              "open": true
             }
           ],
           "open": false
         },
         {
           "id": "mod-7",
-          "title": "M4: CNNs",
+          "title": "M2: Linear Models",
           "goal": "Convolutions, pooling, ResNet, EfficientNet.",
           "sections": [
             {
@@ -376,7 +353,7 @@
         },
         {
           "id": "mod-8",
-          "title": "M5: Transformers & Attention",
+          "title": "M3: Feed Forward Neural Network",
           "goal": "Self-attention, BERT, ViT, scaling laws.",
           "sections": [
             {
@@ -396,7 +373,7 @@
         },
         {
           "id": "mod-9",
-          "title": "M6: Efficient AI",
+          "title": "M5: Convolutional Neural Network",
           "goal": "Model compression, quantization, pruning, energy-aware training.",
           "sections": [
             {
@@ -422,7 +399,14 @@
         },
         {
           "id": "mod-10",
-          "title": "New DL Module",
+          "title": "M6: Recurrent Neural Network",
+          "goal": "",
+          "sections": [],
+          "open": false
+        },
+        {
+          "id": "mod-21",
+          "title": "M7: Attention Mechanism and Transformers",
           "goal": "",
           "sections": [],
           "open": false
@@ -430,6 +414,6 @@
       ]
     }
   ],
-  "groupCounter": 2,
-  "modCounter": 20
+  "groupCounter": 3,
+  "modCounter": 22
 }

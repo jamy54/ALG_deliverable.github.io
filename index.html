@@ -75,7 +75,22 @@
     body:not(.edit-mode) .nav-del-btn,
     body:not(.edit-mode) .f-remove,
     body:not(.edit-mode) .link-add,
-    body:not(.edit-mode) .add-section-btn { display: none !important; }
+    body:not(.edit-mode) .add-section-btn,
+    body:not(.edit-mode) .sec-rename-btn,
+    body:not(.edit-mode) .sec-del-btn { display: none !important; }
+
+    /* Section rename/delete controls */
+    .sec-rename-btn, .sec-del-btn {
+      background: none; border: none; cursor: pointer; padding: 2px 6px;
+      border-radius: 3px; font-size: 12px; color: #aaa;
+    }
+    .sec-rename-btn:hover { background: #e8f0fe; color: #1a73e8; }
+    .sec-del-btn:hover { background: #fee; color: #c0392b; }
+    .sec-title-input {
+      flex: 1; border: none; outline: none; background: transparent;
+      font-size: 14px; font-weight: 600; font-family: inherit; color: #1a73e8;
+      border-bottom: 1.5px solid #1a73e8; padding: 0;
+    }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -498,7 +513,42 @@ function addSection(modId){
   const sid=modId+'-sec-'+Date.now();
   f.mod.sections.push({id:sid,title:'New Section',files:[],open:true});
   renderAll();
-  setTimeout(()=>{ const inp=document.querySelector(`[data-sec-id="${sid}"] .sec-inp`); if(inp){inp.focus();inp.select();} },50);
+  setTimeout(()=>startRenameSection(sid),30);
+}
+
+function findSection(secId){
+  for(const mod of allMods()){
+    const sec=mod.sections.find(s=>s.id===secId);
+    if(sec) return {mod,sec};
+  }
+  return null;
+}
+
+/* ── Rename Section ── */
+function startRenameSection(secId){
+  if(!isEditMode())return;
+  const f=findSection(secId); if(!f)return;
+  const span=document.querySelector(`.section-title[data-sec-title="${secId}"]`); if(!span)return;
+  const inp=document.createElement('input');
+  inp.type='text'; inp.className='sec-title-input'; inp.value=f.sec.title;
+  span.parentNode.replaceChild(inp,span);
+  inp.focus(); inp.select();
+  let saved=false;
+  const save=()=>{ if(saved)return; saved=true; const v=inp.value.trim(); if(v)f.sec.title=v; renderAll(); if(v)toast('Section renamed to "'+f.sec.title+'"'); };
+  inp.addEventListener('blur',save);
+  inp.addEventListener('keydown',e=>{ if(e.key==='Enter')inp.blur(); if(e.key==='Escape'){saved=true;renderAll();} e.stopPropagation(); });
+  inp.addEventListener('click',e=>e.stopPropagation());
+}
+
+/* ── Remove Section ── */
+function removeSection(secId){
+  if(!isEditMode())return;
+  const f=findSection(secId); if(!f)return;
+  const n=f.sec.files.length;
+  if(n>0 && !confirm(`Delete section "${f.sec.title}" and its ${n} link${n!==1?'s':''}?`))return;
+  f.mod.sections=f.mod.sections.filter(s=>s.id!==secId);
+  renderAll();
+  toast('Section deleted.');
 }
 
 function removeFile(secId,idx){
@@ -706,8 +756,10 @@ function renderAll(){
         sb.innerHTML=`
           <div class="section-header" onclick="toggleSection('${sec.id}')">
             <span style="color:#1a73e8;">📁</span>
-            <span class="section-title">${escHtml(sec.title)}</span>
+            <span class="section-title" data-sec-title="${sec.id}" title="Double-click to rename">${escHtml(sec.title)}</span>
             <span class="section-count">${sec.files.length} link${sec.files.length!==1?'s':''}</span>
+            <button class="sec-rename-btn" title="Rename section" onclick="event.stopPropagation();startRenameSection('${sec.id}')">✎</button>
+            <button class="sec-del-btn"    title="Delete section" onclick="event.stopPropagation();removeSection('${sec.id}')">✕</button>
             <span class="section-chevron ${sec.open?'open':''}">▼</span>
           </div>
           <div class="section-body ${sec.open?'open':''}">
@@ -725,6 +777,7 @@ function renderAll(){
             </div>
           </div>
         `;
+        sb.querySelector('.section-title').addEventListener('dblclick',e=>{e.stopPropagation();startRenameSection(sec.id);});
         container.appendChild(sb);
       });
 

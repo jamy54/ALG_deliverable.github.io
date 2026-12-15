@@ -301,23 +301,76 @@
         },
         {
           "id": "mod-6",
-          "title": "M1: Introduction",
-          "goal": "MLP, backpropagation, activation functions.",
+          "title": "M1: Introduction and Preliminaries",
+          "goal": "Introduction to deep learning, tensors, data manipulation, linear algebra, calculus, autograd.",
           "sections": [
             {
-              "id": "mod-6-sec-c3jnri1ietr",
-              "title": "Interactive Tutorial",
+              "id": "mod-6-sec-1797374725718",
+              "title": "Slides",
               "files": [
                 {
-                  "name": "1",
+                  "name": "Introduction to AI, Machine Learning, and Deep Learning",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M1/introduction.pptx"
+                },
+                {
+                  "name": "Preliminaries and Data Manipulation",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M1/preliminary_data_manipulation.pptx"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-6-sec-c3jnri1ietr",
+              "title": "Interactive Tutorials",
+              "files": [
+                {
+                  "name": "Introduction to AI, ML, and Deep Learning",
                   "url": "https://chatlabcontact.github.io/DL-786/M1/Interactive_tutorial/Introduction_to_AI_ML_Deep_Learning_Interactive_Tutorial_WCAG_Aligned.html"
                 },
                 {
-                  "name": "2",
+                  "name": "Preliminaries and Data Manipulation",
                   "url": "https://chatlabcontact.github.io/DL-786/M1/Interactive_tutorial/Preliminaries_Data_Manipulation_Interactive_Tutorial_WCAG_Aligned.html"
                 }
               ],
-              "open": true
+              "open": false
+            },
+            {
+              "id": "mod-6-sec-1797374725719",
+              "title": "Exercises / Question Banks",
+              "files": [
+                {
+                  "name": "Introduction to AI/ML/DL Exercise Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M1/exercise/Introduction_AI_ML_DL_Interactive_Exercise_Bank_60.html"
+                },
+                {
+                  "name": "Preliminaries and Data Manipulation Exercise Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M1/exercise/Preliminaries_Data_Manipulation_Interactive_Exercise_Bank_70.html"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-6-sec-1797374725720",
+              "title": "Practice Notebooks / Colab",
+              "files": [
+                {
+                  "name": "Linear Algebra, Calculus, and Autograd (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M1/practice_notebooks/M1_02_Linear_Algebra_Calculus_Autograd.ipynb"
+                },
+                {
+                  "name": "Linear Algebra, Calculus, and Autograd (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M1/practice_notebooks/M1_02_Linear_Algebra_Calculus_Autograd.ipynb"
+                },
+                {
+                  "name": "Tensors and Data Preprocessing (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M1/practice_notebooks/M1_01_Tensors_Data_Preprocessing.ipynb"
+                },
+                {
+                  "name": "Tensors and Data Preprocessing (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M1/practice_notebooks/M1_01_Tensors_Data_Preprocessing.ipynb"
+                }
+              ],
+              "open": false
             }
           ],
           "open": false
@@ -325,128 +378,440 @@
         {
           "id": "mod-7",
           "title": "M2: Linear Models",
-          "goal": "Convolutions, pooling, ResNet, EfficientNet.",
+          "goal": "Linear regression, logistic regression, softmax classification.",
           "sections": [
             {
               "id": "mod-7-sec-pr85q7ak00r",
-              "title": "Lecture Slides",
-              "files": [],
+              "title": "Slides",
+              "files": [
+                {
+                  "name": "Linear Regression",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M2/linear-regression_long%20copy.pptx"
+                },
+                {
+                  "name": "Linear Regression Exercise Slides",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M2/linear-regression_exercise.pptx"
+                },
+                {
+                  "name": "Logistic Regression",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M2/logistic_regression_updated.pptx"
+                }
+              ],
               "open": false
             },
             {
               "id": "mod-7-sec-h50u8mx420m",
-              "title": "Interactive Tutorial",
+              "title": "Interactive Tutorials",
               "files": [
                 {
-                  "name": "1",
+                  "name": "Logistic Regression Practice Set",
+                  "url": "https://chatlabcontact.github.io/DL-786/M2/interactive_tutorial/Interactive_Logistic_Regression_Practice_Set.html"
+                },
+                {
+                  "name": "Logistic Regression Tutorial",
                   "url": "https://chatlabcontact.github.io/DL-786/M2/interactive_tutorial/Interactive_Logistic_Regression_Tutorial.html"
                 }
               ],
-              "open": true
+              "open": false
+            },
+            {
+              "id": "mod-7-sec-1797374725721",
+              "title": "Exercises / Question Banks",
+              "files": [
+                {
+                  "name": "Linear and Logistic Regression Question Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M2/exercise/M2_Linear_Logistic_Regression_Interactive_Exam_Assignment_Question_Bank_120.html"
+                },
+                {
+                  "name": "Logistic Regression Exercise",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M2/Logistic_regression_exercise.docx"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-7-sec-1797374725722",
+              "title": "Practice Notebooks / Colab",
+              "files": [
+                {
+                  "name": "Binary Logistic Regression (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M2/practice_notebooks/M2_02_Binary_Logistic_Regression_Practice.ipynb"
+                },
+                {
+                  "name": "Binary Logistic Regression (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M2/practice_notebooks/M2_02_Binary_Logistic_Regression_Practice.ipynb"
+                },
+                {
+                  "name": "Linear Regression and Softmax Classification (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M2/practice_notebooks/M2_01_Linear_Regression_Softmax.ipynb"
+                },
+                {
+                  "name": "Linear Regression and Softmax Classification (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M2/practice_notebooks/M2_01_Linear_Regression_Softmax.ipynb"
+                }
+              ],
+              "open": false
             }
           ],
           "open": false
         },
         {
           "id": "mod-8",
-          "title": "M3: Feed Forward Neural Network",
-          "goal": "Self-attention, BERT, ViT, scaling laws.",
+          "title": "M3: Feedforward Neural Networks, Regularization, and Optimization",
+          "goal": "Feedforward networks, backpropagation, initialization, regularization, optimization algorithms.",
           "sections": [
             {
               "id": "mod-8-sec-xtbo8izt5t",
-              "title": "Lecture Slides",
-              "files": [],
+              "title": "Slides",
+              "files": [
+                {
+                  "name": "Feedforward Neural Networks",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M3/feedforward_neural_network.pptx"
+                },
+                {
+                  "name": "Optimization Algorithms",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M3/optimization_algorithm.pptx"
+                },
+                {
+                  "name": "Regularization and Generalization",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M3/regularization.pptx"
+                }
+              ],
               "open": false
             },
             {
               "id": "mod-8-sec-4zu85oslksd",
-              "title": "Interactive Tutorial",
+              "title": "Interactive Tutorials",
               "files": [
                 {
-                  "name": "1",
+                  "name": "Feedforward Neural Network Tutorial",
                   "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/Interactive_Feedforward_Neural_Network_Tutorial.html"
                 },
                 {
-                  "name": "2",
-                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/Regularization_Generalization.html"
+                  "name": "Optimization Algorithms Tutorial",
+                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/Optimization_Algorithms_Interactive_Tutorial_Accessible_V5_Dynamic_Optimizer_Selection.html"
                 },
                 {
-                  "name": "3",
-                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/Optimization_Algorithms_Interactive_Tutorial_Accessible_V5_Dynamic_Optimizer_Selection.html"
+                  "name": "Regularization and Generalization Tutorial",
+                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/Regularization_Generalization.html"
                 }
               ],
-              "open": true
+              "open": false
+            },
+            {
+              "id": "mod-8-sec-1797374725723",
+              "title": "Exercises / Question Banks",
+              "files": [
+                {
+                  "name": "Feedforward Neural Network Question Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/exercise/Feedforward_Neural_Network_Interactive_Exam_Assignment_Question_Bank_V2_Proper_Questions.html"
+                },
+                {
+                  "name": "Optimization Algorithms Question Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/exercise/Optimization_Algorithms_Interactive_Exam_Assignment_Question_Bank_120.html"
+                },
+                {
+                  "name": "Regularization and Generalization Question Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M3/interactive_tutorial/exercise/Regularization_Generalization_Interactive_Exam_Assignment_Question_Bank_120.html"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-8-sec-1797374725724",
+              "title": "Practice Notebooks / Colab",
+              "files": [
+                {
+                  "name": "MLP, Backpropagation, and Initialization (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M3/practice_notebooks/M3_01_MLP_Backprop_Initialization.ipynb"
+                },
+                {
+                  "name": "MLP, Backpropagation, and Initialization (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M3/practice_notebooks/M3_01_MLP_Backprop_Initialization.ipynb"
+                },
+                {
+                  "name": "Optimization, Layers, and Blocks (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M3/practice_notebooks/M3_02_Optimization_Layers_Blocks.ipynb"
+                },
+                {
+                  "name": "Optimization, Layers, and Blocks (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M3/practice_notebooks/M3_02_Optimization_Layers_Blocks.ipynb"
+                },
+                {
+                  "name": "Regularization and Generalization (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M3/practice_notebooks/M3_03_Regularization_Generalization.ipynb"
+                },
+                {
+                  "name": "Regularization and Generalization (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M3/practice_notebooks/M3_03_Regularization_Generalization.ipynb"
+                }
+              ],
+              "open": false
+            }
+          ],
+          "open": false
+        },
+        {
+          "id": "mod-23",
+          "title": "M4: Midterm Review — M1–M3",
+          "goal": "Midterm review of M1–M3.",
+          "sections": [
+            {
+              "id": "mod-23-sec-1797374725725",
+              "title": "Interactive Review",
+              "files": [
+                {
+                  "name": "Midterm Review Guide",
+                  "url": "https://chatlabcontact.github.io/DL-786/M4/interactive_review/M4_Midterm_Review_M1_M3.html"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-23-sec-1797374725726",
+              "title": "Exercises / Question Banks",
+              "files": [
+                {
+                  "name": "Midterm Review Question Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M4/exercise/M4_Midterm_Review_Question_Bank_40.html"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-23-sec-1797374725727",
+              "title": "Practice Notebooks / Colab",
+              "files": [
+                {
+                  "name": "Midterm Review Self-Check (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M4/practice_notebooks/M4_01_Midterm_Review_M1_M3.ipynb"
+                },
+                {
+                  "name": "Midterm Review Self-Check (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M4/practice_notebooks/M4_01_Midterm_Review_M1_M3.ipynb"
+                }
+              ],
+              "open": false
             }
           ],
           "open": false
         },
         {
           "id": "mod-9",
-          "title": "M5: Convolutional Neural Network",
-          "goal": "Model compression, quantization, pruning, energy-aware training.",
+          "title": "M5: Convolutional Neural Networks",
+          "goal": "CNN fundamentals, modern CNN architectures, transfer learning.",
           "sections": [
             {
               "id": "mod-9-sec-lre1k6t8d7",
-              "title": "Lecture Slides",
-              "files": [],
+              "title": "Slides",
+              "files": [
+                {
+                  "name": "CNN Architecture Case Studies",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M5/cnn_case_study.pptx"
+                },
+                {
+                  "name": "CNN Fundamentals",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M5/convolutional_network.pptx"
+                }
+              ],
               "open": false
             },
             {
               "id": "mod-9-sec-1797360295686",
-              "title": "Interactive Tutorial",
+              "title": "Interactive Tutorials",
               "files": [
                 {
-                  "name": "1",
-                  "url": "https://chatlabcontact.github.io/DL-786/M5/interactive_tutorial/CNN_Basic/cnn_rich_index.html"
+                  "name": "CNN Architecture Case Study Tutorial",
+                  "url": "https://chatlabcontact.github.io/DL-786/M5/interactive_tutorial/case_study/cnn_case_index.html"
                 },
                 {
-                  "name": "2",
-                  "url": "https://chatlabcontact.github.io/DL-786/M5/interactive_tutorial/case_study/cnn_case_index.html"
+                  "name": "CNN Fundamentals Tutorial",
+                  "url": "https://chatlabcontact.github.io/DL-786/M5/interactive_tutorial/CNN_Basic/cnn_rich_index.html"
                 }
               ],
-              "open": true
+              "open": false
+            },
+            {
+              "id": "mod-9-sec-1797374725728",
+              "title": "Exercises / Question Banks",
+              "files": [
+                {
+                  "name": "CNN Case Study Exercises",
+                  "url": "https://chatlabcontact.github.io/DL-786/M5/exercise/cnn_case_study_exercises_interactive.html"
+                },
+                {
+                  "name": "CNN Question Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M5/exercise/cnn_exam_assignment_question_bank_interactive.html"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-9-sec-1797374725729",
+              "title": "Practice Notebooks / Colab",
+              "files": [
+                {
+                  "name": "CNNs from Scratch (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M5/practice_notebooks/M5_01_CNN_From_Scratch.ipynb"
+                },
+                {
+                  "name": "CNNs from Scratch (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M5/practice_notebooks/M5_01_CNN_From_Scratch.ipynb"
+                },
+                {
+                  "name": "Modern CNNs and Transfer Learning (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M5/practice_notebooks/M5_02_Modern_CNNs_Transfer_Learning.ipynb"
+                },
+                {
+                  "name": "Modern CNNs and Transfer Learning (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M5/practice_notebooks/M5_02_Modern_CNNs_Transfer_Learning.ipynb"
+                }
+              ],
+              "open": false
             }
           ],
           "open": false
         },
         {
           "id": "mod-10",
-          "title": "M6: Recurrent Neural Network",
-          "goal": "",
+          "title": "M6: Recurrent Neural Networks and Sequence Models",
+          "goal": "RNNs, LSTM, GRU, sequence-to-sequence models.",
           "sections": [
             {
-              "id": "mod-10-sec-1797360308477",
-              "title": "Interactive Tutorial",
+              "id": "mod-10-sec-1797374725730",
+              "title": "Slides",
               "files": [
                 {
-                  "name": "1",
-                  "url": "https://chatlabcontact.github.io/DL-786/M6/interactive_tutorial/rnn_interactive_self_contained_tutorial.html"
+                  "name": "RNN Part 1",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M6/RNN_part1.pptx"
                 },
                 {
-                  "name": "2",
-                  "url": "https://chatlabcontact.github.io/DL-786/M6/interactive_tutorial/rnn_part2_modern_recurrent_networks_interactive_tutorial.html"
+                  "name": "RNN Part 2",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M6/RNN_part2.pptx"
                 }
               ],
-              "open": true
+              "open": false
+            },
+            {
+              "id": "mod-10-sec-1797360308477",
+              "title": "Interactive Tutorials",
+              "files": [
+                {
+                  "name": "Modern Recurrent Networks",
+                  "url": "https://chatlabcontact.github.io/DL-786/M6/interactive_tutorial/rnn_part2_modern_recurrent_networks_interactive_tutorial.html"
+                },
+                {
+                  "name": "RNN Fundamentals",
+                  "url": "https://chatlabcontact.github.io/DL-786/M6/interactive_tutorial/rnn_interactive_self_contained_tutorial.html"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-10-sec-1797374725731",
+              "title": "Exercises / Question Banks",
+              "files": [
+                {
+                  "name": "RNN and Sequence Models Question Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M6/exercise/M6_RNN_Sequence_Models_Interactive_Exam_Assignment_Question_Bank_120.html"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-10-sec-1797374725732",
+              "title": "Practice Notebooks / Colab",
+              "files": [
+                {
+                  "name": "LSTM, GRU, and Seq2Seq (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M6/practice_notebooks/M6_02_LSTM_GRU_Seq2Seq.ipynb"
+                },
+                {
+                  "name": "LSTM, GRU, and Seq2Seq (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M6/practice_notebooks/M6_02_LSTM_GRU_Seq2Seq.ipynb"
+                },
+                {
+                  "name": "RNNs from Scratch (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M6/practice_notebooks/M6_01_RNN_From_Scratch.ipynb"
+                },
+                {
+                  "name": "RNNs from Scratch (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M6/practice_notebooks/M6_01_RNN_From_Scratch.ipynb"
+                }
+              ],
+              "open": false
             }
           ],
           "open": false
         },
         {
           "id": "mod-21",
-          "title": "M7: Attention Mechanism and Transformers",
-          "goal": "",
+          "title": "M7: Attention Mechanisms and Transformers",
+          "goal": "Attention mechanisms, Transformers, LLM fundamentals, generative models.",
           "sections": [
             {
-              "id": "mod-21-sec-1797360312169",
-              "title": "Interactive Tutorial",
+              "id": "mod-21-sec-1797374725733",
+              "title": "Slides",
               "files": [
                 {
-                  "name": "1",
+                  "name": "Attention and Transformers",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M7/attension_transformer.pptx"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-21-sec-1797360312169",
+              "title": "Interactive Tutorials",
+              "files": [
+                {
+                  "name": "Attention and Transformer Tutorial",
                   "url": "https://chatlabcontact.github.io/DL-786/M7/interactive_tutorial/attention_transformer_interactive_tutorial_v3_deep_interactive.html"
                 }
               ],
-              "open": true
+              "open": false
+            },
+            {
+              "id": "mod-21-sec-1797374725734",
+              "title": "Exercises / Question Banks",
+              "files": [
+                {
+                  "name": "Attention and Transformers Question Bank",
+                  "url": "https://chatlabcontact.github.io/DL-786/M7/exercise/M7_Attention_Transformers_Interactive_Exam_Assignment_Question_Bank_120.html"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-21-sec-1797374725735",
+              "title": "Practice Notebooks / Colab",
+              "files": [
+                {
+                  "name": "Attention Mechanisms (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M7/practice_notebooks/M7_01_Attention_Mechanisms.ipynb"
+                },
+                {
+                  "name": "Attention Mechanisms (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M7/practice_notebooks/M7_01_Attention_Mechanisms.ipynb"
+                },
+                {
+                  "name": "Generative Models (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M7/practice_notebooks/M7_03_Generative_Models.ipynb"
+                },
+                {
+                  "name": "Generative Models (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M7/practice_notebooks/M7_03_Generative_Models.ipynb"
+                },
+                {
+                  "name": "Transformers and LLM Fundamentals (Colab)",
+                  "url": "https://colab.research.google.com/github/chatlabcontact/DL-786/blob/main/M7/practice_notebooks/M7_02_Transformers_LLM_Fundamentals.ipynb"
+                },
+                {
+                  "name": "Transformers and LLM Fundamentals (GitHub)",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/M7/practice_notebooks/M7_02_Transformers_LLM_Fundamentals.ipynb"
+                }
+              ],
+              "open": false
             }
           ],
           "open": false
@@ -455,5 +820,5 @@
     }
   ],
   "groupCounter": 3,
-  "modCounter": 22
+  "modCounter": 23
 }

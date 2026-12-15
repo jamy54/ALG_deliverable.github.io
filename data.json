@@ -305,33 +305,45 @@
         },
         {
           "id": "mod-6",
-          "title": "M2: Neural Networks",
+          "title": "M1: Introduction",
           "goal": "MLP, backpropagation, activation functions.",
           "sections": [
             {
               "id": "mod-6-sec-z3wuivg17xc",
               "title": "Lecture Slides",
               "files": [],
-              "open": false
+              "open": true
             },
             {
               "id": "mod-6-sec-8q1d2dwpehn",
               "title": "Lab Notebooks",
               "files": [],
-              "open": false
+              "open": true
             },
             {
               "id": "mod-6-sec-c3jnri1ietr",
               "title": "Datasets",
               "files": [],
-              "open": false
+              "open": true
+            },
+            {
+              "id": "mod-6-sec-1797353276929",
+              "title": "New Section",
+              "files": [],
+              "open": true
+            },
+            {
+              "id": "mod-6-sec-1797353349227",
+              "title": "New Section",
+              "files": [],
+              "open": true
             }
           ],
           "open": false
         },
         {
           "id": "mod-7",
-          "title": "M4: CNNs",
+          "title": "M2: Linear Models",
           "goal": "Convolutions, pooling, ResNet, EfficientNet.",
           "sections": [
             {
@@ -357,7 +369,7 @@
         },
         {
           "id": "mod-8",
-          "title": "M5: Transformers & Attention",
+          "title": "M3: Feed Forward Neural Network",
           "goal": "Self-attention, BERT, ViT, scaling laws.",
           "sections": [
             {
@@ -377,7 +389,7 @@
         },
         {
           "id": "mod-9",
-          "title": "M6: Efficient AI",
+          "title": "M5: Convolutional Neural Network",
           "goal": "Model compression, quantization, pruning, energy-aware training.",
           "sections": [
             {
@@ -403,7 +415,14 @@
         },
         {
           "id": "mod-10",
-          "title": "New DL Module",
+          "title": "M6: Recurrent Neural Network",
+          "goal": "",
+          "sections": [],
+          "open": false
+        },
+        {
+          "id": "mod-20",
+          "title": "M7: Attention Mechanism and Transformers",
           "goal": "",
           "sections": [],
           "open": false
@@ -411,6 +430,6 @@
       ]
     }
   ],
-  "groupCounter": 2,
-  "modCounter": 19
+  "groupCounter": 3,
+  "modCounter": 20
 }

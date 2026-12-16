@@ -11,16 +11,15 @@
           "goal": "Course overview, tools setup, and expectations.",
           "sections": [
             {
-              "id": "mod-1-sec-lu5c26q94wc",
-              "title": "Course Intro",
-              "files": [],
-              "open": false
-            },
-            {
-              "id": "mod-1-sec-45dl8i6nemi",
-              "title": "Setup & Environment",
-              "files": [],
-              "open": false
+              "id": "mod-1-sec-1797384435182",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "CS7267_Lecture0 – Introduction",
+                  "url": "https://drive.google.com/file/d/1Ivz58D-QWfMiQa4ok1L2KNRWU8vYI4oV/view?usp=sharing"
+                }
+              ],
+              "open": true
             }
           ],
           "open": false
@@ -53,7 +52,7 @@
               "id": "mod-2-sec-ue40615p16m",
               "title": "Lecture Slides",
               "files": [],
-              "open": false
+              "open": true
             },
             {
               "id": "mod-2-sec-0xhkaw3nca1f",
@@ -75,25 +74,40 @@
         },
         {
           "id": "mod-4",
-          "title": "M1: Data Preprocessing",
-          "goal": "",
+          "title": "M1: Data Preparation",
+          "goal": "Preparing data for learning.",
           "sections": [
             {
               "id": "mod-4-sec-zcdb271sgt",
               "title": "Lecture Slides",
-              "files": [],
-              "open": true
-            },
-            {
-              "id": "mod-4-sec-82pmnl997lx",
-              "title": "Papers",
-              "files": [],
+              "files": [
+                {
+                  "name": "CS7267_Lecture1 – Data Preparation",
+                  "url": "https://drive.google.com/file/d/1kEIhOMerQXdfFPILqQqvMFV9q_I0MVhi/view?usp=sharing"
+                }
+              ],
               "open": true
             },
             {
               "id": "mod-4-sec-vzskmw4ugr",
               "title": "Lab Notebooks",
-              "files": [],
+              "files": [
+                {
+                  "name": "Data Preparation",
+                  "url": "https://drive.google.com/file/d/1jrfi_xbiI7jt1rI35F1MtxhpKf4C2hLT/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-4-sec-1797384435183",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "Data Preparation Hands-on",
+                  "url": "https://drive.google.com/file/d/1-OrR_9-TOvw3ScAoOYWMSYHbEmEO3Bfw/view?usp=sharing"
+                }
+              ],
               "open": true
             }
           ],
@@ -101,16 +115,46 @@
         },
         {
           "id": "mod-11",
-          "title": "M2: Unsupervised Algorithm",
-          "goal": "",
+          "title": "M2: Unsupervised Learning and Clustering",
+          "goal": "Similarity, k-means, GMM, hierarchical clustering, clustering validation.",
           "sections": [
             {
+              "id": "mod-11-sec-1797384435184",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "CS7267_Lecture2.1 – Unsupervised Learning and Similarity",
+                  "url": "https://drive.google.com/file/d/1qgwnHt7lyWkdzQdP51kiBARrnXA_Lq9b/view?usp=sharing"
+                },
+                {
+                  "name": "CS7267_Lecture2.2 – K-means and GMM Clustering",
+                  "url": "https://drive.google.com/file/d/1bt80piwTmtPaG8YJWKfrT2l0GFTpvAqe/view?usp=drive_link"
+                },
+                {
+                  "name": "CS7267_Lecture2.3 – Hierarchical Clustering and Clustering Validation",
+                  "url": "https://drive.google.com/file/d/1itFCxJy0XbyUJWkFOOHP5_aO5dp5VwyQ/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
               "id": "mod-11-sec-1786126839876",
-              "title": "Lab Notebook",
+              "title": "Lab Notebooks",
               "files": [
                 {
                   "name": "Hierarchical Clustering",
                   "url": "https://colab.research.google.com/drive/1q825Hni0cmIA_My2YlRPVuMiupjB1vml"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-11-sec-1797384435185",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "Unsupervised Learning and Clustering Hands-on",
+                  "url": "https://drive.google.com/file/d/1e_-i9dp-Rbj8BihJv3KVHH-YrwCktqoW/view?usp=drive_link"
                 }
               ],
               "open": true
@@ -121,11 +165,22 @@
         {
           "id": "mod-12",
           "title": "M3: Supervised Learning",
-          "goal": "",
+          "goal": "Logistic regression, decision trees.",
           "sections": [
             {
+              "id": "mod-12-sec-1797384435186",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "CS7267_Lecture3 – Supervised Learning",
+                  "url": "https://drive.google.com/file/d/1NcQ83hKFE-niAhJn1Jj9t23S00qCXgHx/view?usp=drive_link"
+                }
+              ],
+              "open": false
+            },
+            {
               "id": "mod-12-sec-1786126920979",
-              "title": "Lab Notebook",
+              "title": "Lab Notebooks",
               "files": [
                 {
                   "name": "Logistic Regression",
@@ -137,6 +192,17 @@
                 }
               ],
               "open": true
+            },
+            {
+              "id": "mod-12-sec-1797384435187",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "Supervised Learning Hands-on",
+                  "url": "https://drive.google.com/file/d/1RyR_IM_7VB6HOO61OGffqUONTBznX_c0/view?usp=drive_link"
+                }
+              ],
+              "open": true
             }
           ],
           "open": false
@@ -144,11 +210,22 @@
         {
           "id": "mod-13",
           "title": "M4: Evaluation",
-          "goal": "",
+          "goal": "Confusion matrix, F1, ROC curve, cross-validation.",
           "sections": [
             {
+              "id": "mod-13-sec-1797384435188",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "CS7267_Lecture4 – Evaluation",
+                  "url": "https://drive.google.com/file/d/1hVnYGsnaIy4UonnX5N3dErCP4BsQ3SO0/view?usp=drive_link"
+                }
+              ],
+              "open": false
+            },
+            {
               "id": "mod-13-sec-1786127004567",
-              "title": "Lab Notebook",
+              "title": "Lab Notebooks",
               "files": [
                 {
                   "name": "Evaluation Metrics: Confusion Matrix, F1, ROC Curve",
@@ -160,6 +237,17 @@
                 }
               ],
               "open": true
+            },
+            {
+              "id": "mod-13-sec-1797384435189",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "Evaluation Hands-on Guideline",
+                  "url": "https://drive.google.com/file/d/1KMkvrZpDFdDHk8aZoieCH1Wf68hBHwuu/view?usp=drive_link"
+                }
+              ],
+              "open": true
             }
           ],
           "open": false
@@ -167,15 +255,37 @@
         {
           "id": "mod-16",
           "title": "M5: Support Vector Machine",
-          "goal": "",
+          "goal": "SVM and kernels.",
           "sections": [
             {
-              "id": "mod-16-sec-1795028564602",
-              "title": "Lab Notebook",
+              "id": "mod-16-sec-1797384435190",
+              "title": "Lecture Slides",
               "files": [
                 {
-                  "name": "SVM Hands on",
+                  "name": "CS7267_Lecture5 – SVM and Kernels",
+                  "url": "https://drive.google.com/file/d/1Bp6CEmdY9GEeX7xjLxIPnLXjwnZm_2g2/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-16-sec-1795028564602",
+              "title": "Lab Notebooks",
+              "files": [
+                {
+                  "name": "SVM",
                   "url": "https://colab.research.google.com/drive/1ScnDkEn9KFJPSVXQdOxzLPArhkJr3580"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-16-sec-1797384435191",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "SVM Hands-on Guideline",
+                  "url": "https://drive.google.com/file/d/1n7NsfqUOAYUxj6RMRJuJjS1EXrDWUOVP/view?usp=drive_link"
                 }
               ],
               "open": true
@@ -185,23 +295,84 @@
         },
         {
           "id": "mod-20",
-          "title": "M6:ML Software",
-          "goal": "",
-          "sections": [],
+          "title": "M6: ML Software and Packages",
+          "goal": "PyTorch and Keras.",
+          "sections": [
+            {
+              "id": "mod-20-sec-1797384435192",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "ML Software",
+                  "url": "https://drive.google.com/file/d/146Tuu1VKfiREqSsUcfLgMJ4qj6u1RlTo/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-20-sec-1797384435193",
+              "title": "Lab Notebooks",
+              "files": [
+                {
+                  "name": "Introduction to PyTorch",
+                  "url": "https://docs.pytorch.org/tutorials/beginner/introyt/introyt_index.html"
+                },
+                {
+                  "name": "Introduction to PyTorch Tensors",
+                  "url": "https://docs.pytorch.org/tutorials/beginner/introyt/tensors_deeper_tutorial.html"
+                },
+                {
+                  "name": "Fundamentals of Autograd",
+                  "url": "https://docs.pytorch.org/tutorials/beginner/introyt/autogradyt_tutorial.html"
+                },
+                {
+                  "name": "Building Models with PyTorch",
+                  "url": "https://docs.pytorch.org/tutorials/beginner/introyt/modelsyt_tutorial.html"
+                },
+                {
+                  "name": "Keras",
+                  "url": "https://www.tensorflow.org/tutorials/keras/classification"
+                }
+              ],
+              "open": true
+            }
+          ],
           "open": false
         },
         {
           "id": "mod-17",
-          "title": "M7:Neural network",
-          "goal": "",
+          "title": "M7: Neural Network",
+          "goal": "Fully connected neural networks.",
           "sections": [
             {
-              "id": "mod-17-sec-1795028795996",
-              "title": "Lab Notebook",
+              "id": "mod-17-sec-1797384435194",
+              "title": "Lecture Slides",
               "files": [
                 {
-                  "name": "NN Hands on Mnist",
+                  "name": "Neural Network Lecture",
+                  "url": "https://drive.google.com/file/d/1lsb-ndys27iUhDsa_-PLE-agSrOYdGwW/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-17-sec-1795028795996",
+              "title": "Lab Notebooks",
+              "files": [
+                {
+                  "name": "PyTorch MNIST Fully Connected",
                   "url": "https://colab.research.google.com/drive/1BqoyguNYNlkbrmr04DJ9NSwUPuCYpD6x?usp=sharing"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-17-sec-1797384435195",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "Neural Network Hands-on",
+                  "url": "https://drive.google.com/file/d/117JMcohedxF2N6ybPHIJ90pdTNSldfPv/view?usp=drive_link"
                 }
               ],
               "open": true
@@ -211,19 +382,53 @@
         },
         {
           "id": "mod-18",
-          "title": "M8:CNN",
-          "goal": "",
-          "sections": [],
+          "title": "M8: CNN",
+          "goal": "Convolutional neural networks.",
+          "sections": [
+            {
+              "id": "mod-18-sec-1797384435196",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "CS7267_Lecture8 – CNN",
+                  "url": "https://drive.google.com/file/d/1otPIoyZ0d1Oljl2DUDyocJSbboTOjaN1/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-18-sec-1797384435197",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "CNN Hands-on",
+                  "url": "https://drive.google.com/file/d/1tU5Jh2Fv2U4b2-v8QRjgoCr-LhVnPyBQ/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            }
+          ],
           "open": false
         },
         {
           "id": "mod-19",
-          "title": "M9:Deep Learning",
-          "goal": "",
+          "title": "M9: Deep Learning",
+          "goal": "GANs, diffusion models, Vision Transformers.",
           "sections": [
             {
+              "id": "mod-19-sec-1797384435198",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "CS7267_Lecture9 – Deep Learning",
+                  "url": "https://drive.google.com/file/d/1bqiG4AHWIJW_pr7uldjr-A5A2kNOzhPW/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
               "id": "mod-19-sec-1795029279304",
-              "title": "Lab Notebook",
+              "title": "Lab Notebooks",
               "files": [
                 {
                   "name": "GAN",
@@ -232,6 +437,21 @@
                 {
                   "name": "Diffusion Model",
                   "url": "https://colab.research.google.com/drive/1lbpOsvfbQCeYdZrUQX1X24ckBEnOhA7W"
+                },
+                {
+                  "name": "Vision Transformer",
+                  "url": "https://colab.research.google.com/drive/1uyy0MpK-fwamWHtAMlCTl4_eAw5L8hQK"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-19-sec-1797384435199",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "Deep Learning Hands-on",
+                  "url": "https://drive.google.com/file/d/1EH8T2dtZjVTPmpHg-lrBNCL89vlWgBU9/view?usp=drive_link"
                 }
               ],
               "open": true
@@ -241,36 +461,38 @@
         },
         {
           "id": "mod-3",
-          "title": "M10: Optimization",
-          "goal": "SGD, Adam, learning rate schedules, regularization.",
+          "title": "M10: Regression and Optimization",
+          "goal": "Regression models and optimization.",
           "sections": [
             {
               "id": "mod-3-sec-nz9dxynohe",
               "title": "Lecture Slides",
-              "files": [],
-              "open": true
+              "files": [
+                {
+                  "name": "Regression and Optimization",
+                  "url": "https://drive.google.com/file/d/1l9eQkGXzWRXDS2ZT-nhVj2KX2HorrmWY/view?usp=drive_link"
+                }
+              ],
+              "open": false
             },
             {
               "id": "mod-3-sec-bojqiyfavfu",
               "title": "Lab Notebooks",
-              "files": [],
-              "open": true
-            }
-          ],
-          "open": false
-        },
-        {
-          "id": "mod-5",
-          "title": "M11: Ensemle Approach",
-          "goal": "",
-          "sections": [
-            {
-              "id": "mod-5-sec-1795028593582",
-              "title": "Lab Notebook",
               "files": [
                 {
-                  "name": "Ensemble Hands on",
-                  "url": "https://colab.research.google.com/drive/1RemUhuJ23SmkCaHO5t9s4rSiPIpq_6cF"
+                  "name": "Linear Regression Model",
+                  "url": "https://drive.google.com/file/d/15v-TV2OUOc6bCIDzRDf8W3Ro6ongt2ht/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-3-sec-1797384435200",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "Regression Hands-on",
+                  "url": "https://drive.google.com/file/d/1BhfmtdtvYVIl1dRkLZcENjzlAYa6aQpb/view?usp=drive_link"
                 }
               ],
               "open": true
@@ -279,10 +501,44 @@
           "open": false
         },
         {
-          "id": "mod-22",
-          "title": "M12: Privacy-Preserving ML",
-          "goal": "Federated learning, differential privacy, secure aggregation.",
-          "sections": [],
+          "id": "mod-5",
+          "title": "M11: Ensemble Approach",
+          "goal": "Ensemble methods.",
+          "sections": [
+            {
+              "id": "mod-5-sec-1797384435201",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "Ensemble Lecture",
+                  "url": "https://drive.google.com/file/d/12cT-EbhTYpcykICKJLvz8kmWMG95GNQF/view?usp=drive_link"
+                }
+              ],
+              "open": false
+            },
+            {
+              "id": "mod-5-sec-1795028593582",
+              "title": "Lab Notebooks",
+              "files": [
+                {
+                  "name": "Ensemble Notebook",
+                  "url": "https://colab.research.google.com/drive/1RemUhuJ23SmkCaHO5t9s4rSiPIpq_6cF?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-5-sec-1797384435202",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "Ensemble Hands-on",
+                  "url": "https://drive.google.com/file/d/11bhHr6Xg1aAffcy_hmhVR4X_IkeDLnSb/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            }
+          ],
           "open": false
         }
       ]
@@ -296,7 +552,19 @@
           "id": "mod-14",
           "title": "Syllabus",
           "goal": "",
-          "sections": [],
+          "sections": [
+            {
+              "id": "mod-14-sec-1797384860238",
+              "title": "Syllabus",
+              "files": [
+                {
+                  "name": "Syllabus",
+                  "url": "https://github.com/chatlabcontact/DL-786/blob/main/Syllabus_OER_DL.docx"
+                }
+              ],
+              "open": true
+            }
+          ],
           "open": false
         },
         {

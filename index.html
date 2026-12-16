@@ -100,7 +100,7 @@
 
     /* ── Sidebar ── */
     #sidebar {
-      width: 240px; background: #fff; border-right: 1px solid #ddd;
+      width: 320px; background: #fff; border-right: 1px solid #ddd;
       display: flex; flex-direction: column; overflow-y: auto; flex-shrink: 0;
     }
     #sidebar h2 {
@@ -131,13 +131,13 @@
     .grp-title-text {
       font-size: 11px; font-weight: 700; color: #1a73e8;
       text-transform: uppercase; letter-spacing: 0.06em;
-      overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100px;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0;
     }
     .grp-title-input {
       border: none; outline: none; background: transparent;
       font-size: 11px; font-weight: 700; font-family: inherit;
       color: #1a73e8; text-transform: uppercase; letter-spacing: 0.06em;
-      border-bottom: 1.5px solid #1a73e8; max-width: 100px; width: 100px; padding: 0;
+      border-bottom: 1.5px solid #1a73e8; flex: 1; min-width: 0; padding: 0;
     }
     .grp-badge {
       background: #1a73e8; color: #fff; border-radius: 20px;
@@ -168,13 +168,13 @@
     .nav-item.active .nav-label { color: #1a73e8; font-weight: 600; }
     .nav-drag { color: #ccc; font-size: 12px; cursor: grab; flex-shrink: 0; }
     .nav-title-text {
-      font-size: 13px; white-space: nowrap; overflow: hidden;
-      text-overflow: ellipsis; max-width: 110px;
+      font-size: 13px; line-height: 1.35; white-space: normal;
+      overflow-wrap: anywhere; flex: 1; min-width: 0;
     }
     .nav-title-input {
       border: none; outline: none; background: #fff;
       font-size: 13px; font-family: inherit; color: #1a73e8; font-weight: 600;
-      border-bottom: 1.5px solid #1a73e8; max-width: 110px; width: 110px; padding: 0;
+      border-bottom: 1.5px solid #1a73e8; flex: 1; min-width: 0; width: 100%; padding: 0;
     }
     .nav-item-actions { display: flex; align-items: center; gap: 1px; flex-shrink: 0; }
     .nav-rename-btn, .nav-del-btn {
@@ -694,7 +694,7 @@ function renderAll(){
       navEl.innerHTML=`
         <div class="nav-label">
           <span class="nav-drag">⠿</span>
-          <span class="nav-title-text" data-mod-id="${mod.id}" title="Double-click to rename">${escHtml(mod.title)}</span>
+          <span class="nav-title-text" data-mod-id="${mod.id}" title="${escHtml(mod.title)}">${escHtml(mod.title)}</span>
         </div>
         <div class="nav-item-actions">
           <button class="nav-rename-btn" title="Rename" onclick="event.stopPropagation();startRenameNav('${mod.id}')">✎</button>

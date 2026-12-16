@@ -45,13 +45,18 @@
         },
         {
           "id": "mod-2",
-          "title": "M0: Foundations of ML",
+          "title": "M1: Foundations of ML",
           "goal": "Linear models, loss functions, gradient descent.",
           "sections": [
             {
               "id": "mod-2-sec-ue40615p16m",
               "title": "Lecture Slides",
-              "files": [],
+              "files": [
+                {
+                  "name": "Introduction",
+                  "url": "https://drive.google.com/file/d/1Ivz58D-QWfMiQa4ok1L2KNRWU8vYI4oV/view?usp=drive_link"
+                }
+              ],
               "open": true
             },
             {
@@ -209,7 +214,7 @@
         },
         {
           "id": "mod-13",
-          "title": "M4: Evaluation",
+          "title": "M3: Evaluation",
           "goal": "Confusion matrix, F1, ROC curve, cross-validation.",
           "sections": [
             {
@@ -253,49 +258,8 @@
           "open": false
         },
         {
-          "id": "mod-16",
-          "title": "M5: Support Vector Machine",
-          "goal": "SVM and kernels.",
-          "sections": [
-            {
-              "id": "mod-16-sec-1797384435190",
-              "title": "Lecture Slides",
-              "files": [
-                {
-                  "name": "CS7267_Lecture5 – SVM and Kernels",
-                  "url": "https://drive.google.com/file/d/1Bp6CEmdY9GEeX7xjLxIPnLXjwnZm_2g2/view?usp=drive_link"
-                }
-              ],
-              "open": true
-            },
-            {
-              "id": "mod-16-sec-1795028564602",
-              "title": "Lab Notebooks",
-              "files": [
-                {
-                  "name": "SVM",
-                  "url": "https://colab.research.google.com/drive/1ScnDkEn9KFJPSVXQdOxzLPArhkJr3580"
-                }
-              ],
-              "open": true
-            },
-            {
-              "id": "mod-16-sec-1797384435191",
-              "title": "Hands-on Guide",
-              "files": [
-                {
-                  "name": "SVM Hands-on Guideline",
-                  "url": "https://drive.google.com/file/d/1n7NsfqUOAYUxj6RMRJuJjS1EXrDWUOVP/view?usp=drive_link"
-                }
-              ],
-              "open": true
-            }
-          ],
-          "open": false
-        },
-        {
           "id": "mod-20",
-          "title": "M6: ML Software and Packages",
+          "title": "M4: ML Software and Packages",
           "goal": "PyTorch and Keras.",
           "sections": [
             {
@@ -341,7 +305,7 @@
         },
         {
           "id": "mod-17",
-          "title": "M7: Neural Network",
+          "title": "M4: Neural Network",
           "goal": "Fully connected neural networks.",
           "sections": [
             {
@@ -382,7 +346,7 @@
         },
         {
           "id": "mod-18",
-          "title": "M8: CNN",
+          "title": "M4: CNN",
           "goal": "Convolutional neural networks.",
           "sections": [
             {
@@ -412,7 +376,7 @@
         },
         {
           "id": "mod-19",
-          "title": "M9: Deep Learning",
+          "title": "M5: Deep Learning",
           "goal": "GANs, diffusion models, Vision Transformers.",
           "sections": [
             {
@@ -461,7 +425,7 @@
         },
         {
           "id": "mod-3",
-          "title": "M10: Regression and Optimization",
+          "title": "M5: Regression and Optimization",
           "goal": "Regression models and optimization.",
           "sections": [
             {
@@ -501,8 +465,49 @@
           "open": false
         },
         {
+          "id": "mod-16",
+          "title": "M6: Support Vector Machine",
+          "goal": "SVM and kernels.",
+          "sections": [
+            {
+              "id": "mod-16-sec-1797384435190",
+              "title": "Lecture Slides",
+              "files": [
+                {
+                  "name": "CS7267_Lecture5 – SVM and Kernels",
+                  "url": "https://drive.google.com/file/d/1Bp6CEmdY9GEeX7xjLxIPnLXjwnZm_2g2/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-16-sec-1795028564602",
+              "title": "Lab Notebooks",
+              "files": [
+                {
+                  "name": "SVM",
+                  "url": "https://colab.research.google.com/drive/1ScnDkEn9KFJPSVXQdOxzLPArhkJr3580"
+                }
+              ],
+              "open": true
+            },
+            {
+              "id": "mod-16-sec-1797384435191",
+              "title": "Hands-on Guide",
+              "files": [
+                {
+                  "name": "SVM Hands-on Guideline",
+                  "url": "https://drive.google.com/file/d/1n7NsfqUOAYUxj6RMRJuJjS1EXrDWUOVP/view?usp=drive_link"
+                }
+              ],
+              "open": true
+            }
+          ],
+          "open": false
+        },
+        {
           "id": "mod-5",
-          "title": "M11: Ensemble Approach",
+          "title": "M6: Ensemble Approach",
           "goal": "Ensemble methods.",
           "sections": [
             {
